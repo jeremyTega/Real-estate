@@ -20,32 +20,46 @@ export function Footer() {
               </div>
             </Link>
             <p className="text-background/70 text-sm leading-relaxed">
-              Revolutionizing real estate investment through tokenized ownership.
-              Own a piece of luxury properties worldwide.
+              Revolutionizing real estate investment through tokenized
+              ownership. Own a piece of luxury properties worldwide.
             </p>
           </div>
 
           {/* Quick Links */}
           <div>
-            <h4 className="font-serif text-lg font-semibold mb-4 text-background">Quick Links</h4>
+            <h4 className="font-serif text-lg font-semibold mb-4 text-background">
+              Quick Links
+            </h4>
             <ul className="space-y-3">
               <li>
-                <Link href="/" className="text-background/70 hover:text-primary text-sm transition-colors">
+                <Link
+                  href="/"
+                  className="text-background/70 hover:text-primary text-sm transition-colors"
+                >
                   Home
                 </Link>
               </li>
               <li>
-                <Link href="/properties" className="text-background/70 hover:text-primary text-sm transition-colors">
+                <Link
+                  href="/properties"
+                  className="text-background/70 hover:text-primary text-sm transition-colors"
+                >
                   Buy Estate
                 </Link>
               </li>
               <li>
-                <Link href="/#about" className="text-background/70 hover:text-primary text-sm transition-colors">
+                <Link
+                  href="/#about"
+                  className="text-background/70 hover:text-primary text-sm transition-colors"
+                >
                   About Us
                 </Link>
               </li>
               <li>
-                <Link href="/#testimonials" className="text-background/70 hover:text-primary text-sm transition-colors">
+                <Link
+                  href="/#testimonials"
+                  className="text-background/70 hover:text-primary text-sm transition-colors"
+                >
                   Testimonials
                 </Link>
               </li>
@@ -54,20 +68,31 @@ export function Footer() {
 
           {/* Properties */}
           <div>
-            <h4 className="font-serif text-lg font-semibold mb-4 text-background">Properties</h4>
+            <h4 className="font-serif text-lg font-semibold mb-4 text-background">
+              Properties
+            </h4>
             <ul className="space-y-3">
               <li>
-                <Link href="/properties?country=USA" className="text-background/70 hover:text-primary text-sm transition-colors">
+                <Link
+                  href="/properties?country=USA"
+                  className="text-background/70 hover:text-primary text-sm transition-colors"
+                >
                   USA Properties
                 </Link>
               </li>
               <li>
-                <Link href="/properties?country=UK" className="text-background/70 hover:text-primary text-sm transition-colors">
+                <Link
+                  href="/properties?country=UK"
+                  className="text-background/70 hover:text-primary text-sm transition-colors"
+                >
                   UK Properties
                 </Link>
               </li>
               <li>
-                <Link href="/properties?country=Canada" className="text-background/70 hover:text-primary text-sm transition-colors">
+                <Link
+                  href="/properties?country=Canada"
+                  className="text-background/70 hover:text-primary text-sm transition-colors"
+                >
                   Canada Properties
                 </Link>
               </li>
@@ -76,7 +101,9 @@ export function Footer() {
 
           {/* Contact */}
           <div>
-            <h4 className="font-serif text-lg font-semibold mb-4 text-background">Contact Us</h4>
+            <h4 className="font-serif text-lg font-semibold mb-4 text-background">
+              Contact Us
+            </h4>
             <ul className="space-y-3">
               <li className="flex items-center gap-2 text-background/70 text-sm">
                 <Mail className="h-4 w-4 text-primary" />
@@ -84,7 +111,7 @@ export function Footer() {
               </li>
               <li className="flex items-center gap-2 text-background/70 text-sm">
                 <Phone className="h-4 w-4 text-primary" />
-                +234 808 182 5445
+                +13212360824
               </li>
               <li className="flex items-start gap-2 text-background/70 text-sm">
                 <MapPin className="h-4 w-4 text-primary mt-0.5" />
@@ -100,10 +127,16 @@ export function Footer() {
               © 2024 James Kennel Estates. All rights reserved.
             </p>
             <div className="flex gap-6">
-              <Link href="#" className="text-background/50 hover:text-primary text-sm transition-colors">
+              <Link
+                href="#"
+                className="text-background/50 hover:text-primary text-sm transition-colors"
+              >
                 Privacy Policy
               </Link>
-              <Link href="#" className="text-background/50 hover:text-primary text-sm transition-colors">
+              <Link
+                href="#"
+                className="text-background/50 hover:text-primary text-sm transition-colors"
+              >
                 Terms of Service
               </Link>
             </div>

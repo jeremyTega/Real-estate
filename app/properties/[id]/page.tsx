@@ -39,9 +39,10 @@ export default function PropertyDetailPage({
   }
 
   const whatsappMessage = encodeURIComponent(
-    `Hi! I'm interested in purchasing units in the ${property.name} property located at ${property.location}. Please provide more information about available units and the purchase process.`
+    `Hi! I'm interested in purchasing units in the ${property.name} property located at ${property.location}. Please provide more information about available units and the purchase process.`,
   );
-  const whatsappLink = `https://wa.me/2348081825445?text=${whatsappMessage}`;
+  const whatsappLink = `https://wa.me/13212360824
+?text=${whatsappMessage}`;
 
   // Get similar properties
   const similarProperties = properties
@@ -54,7 +55,7 @@ export default function PropertyDetailPage({
 
   const prevImage = () => {
     setSelectedImage(
-      (prev) => (prev - 1 + property.images.length) % property.images.length
+      (prev) => (prev - 1 + property.images.length) % property.images.length,
     );
   };
 
@@ -185,7 +186,9 @@ export default function PropertyDetailPage({
                         : "bg-secondary text-foreground"
                     }`}
                   >
-                    {property.type === "whole" ? "Whole Property" : "Units Available"}
+                    {property.type === "whole"
+                      ? "Whole Property"
+                      : "Units Available"}
                   </span>
                 </div>
                 <h1 className="font-serif text-3xl md:text-4xl font-bold text-foreground mb-3">
@@ -201,12 +204,16 @@ export default function PropertyDetailPage({
               <div className="grid grid-cols-3 gap-6 p-6 bg-secondary rounded-2xl mb-8">
                 <div className="text-center">
                   <Bed className="h-6 w-6 mx-auto text-primary mb-2" />
-                  <p className="text-2xl font-bold text-foreground">{property.bedrooms}</p>
+                  <p className="text-2xl font-bold text-foreground">
+                    {property.bedrooms}
+                  </p>
                   <p className="text-sm text-muted-foreground">Bedrooms</p>
                 </div>
                 <div className="text-center">
                   <Bath className="h-6 w-6 mx-auto text-primary mb-2" />
-                  <p className="text-2xl font-bold text-foreground">{property.bathrooms}</p>
+                  <p className="text-2xl font-bold text-foreground">
+                    {property.bathrooms}
+                  </p>
                   <p className="text-sm text-muted-foreground">Bathrooms</p>
                 </div>
                 <div className="text-center">
@@ -257,7 +264,9 @@ export default function PropertyDetailPage({
                       <TrendingUp className="h-6 w-6 text-primary" />
                     </div>
                     <div>
-                      <h3 className="font-semibold text-foreground">High Returns</h3>
+                      <h3 className="font-semibold text-foreground">
+                        High Returns
+                      </h3>
                       <p className="text-sm text-muted-foreground">
                         Expected annual appreciation of 15-25%
                       </p>
@@ -268,7 +277,9 @@ export default function PropertyDetailPage({
                       <Shield className="h-6 w-6 text-primary" />
                     </div>
                     <div>
-                      <h3 className="font-semibold text-foreground">Secure Investment</h3>
+                      <h3 className="font-semibold text-foreground">
+                        Secure Investment
+                      </h3>
                       <p className="text-sm text-muted-foreground">
                         Backed by real property assets
                       </p>
@@ -279,7 +290,9 @@ export default function PropertyDetailPage({
                       <Award className="h-6 w-6 text-primary" />
                     </div>
                     <div>
-                      <h3 className="font-semibold text-foreground">Ownership Certificate</h3>
+                      <h3 className="font-semibold text-foreground">
+                        Ownership Certificate
+                      </h3>
                       <p className="text-sm text-muted-foreground">
                         Official documentation provided
                       </p>
@@ -294,14 +307,18 @@ export default function PropertyDetailPage({
               <div className="sticky top-28 bg-card border border-border rounded-2xl p-6 shadow-lg">
                 {/* Price */}
                 <div className="mb-6">
-                  <p className="text-sm text-muted-foreground">Total Property Value</p>
+                  <p className="text-sm text-muted-foreground">
+                    Total Property Value
+                  </p>
                   <p className="text-3xl font-bold text-foreground">
                     {formatPrice(property.price)}
                   </p>
                 </div>
 
                 <div className="border-t border-border pt-6 mb-6">
-                  <p className="text-sm text-muted-foreground">Price Per Unit</p>
+                  <p className="text-sm text-muted-foreground">
+                    Price Per Unit
+                  </p>
                   <p className="text-2xl font-bold text-primary">
                     {formatPrice(property.pricePerUnit)}
                   </p>
@@ -310,7 +327,9 @@ export default function PropertyDetailPage({
                 {/* Units Availability */}
                 <div className="mb-6">
                   <div className="flex justify-between text-sm mb-2">
-                    <span className="text-muted-foreground">Units Available</span>
+                    <span className="text-muted-foreground">
+                      Units Available
+                    </span>
                     <span className="font-semibold text-foreground">
                       {property.availableUnits} / {property.totalUnits}
                     </span>
@@ -324,18 +343,22 @@ export default function PropertyDetailPage({
                     />
                   </div>
                   <p className="text-xs text-muted-foreground mt-2">
-                    {property.totalUnits - property.availableUnits} units already sold
+                    {property.totalUnits - property.availableUnits} units
+                    already sold
                   </p>
                 </div>
 
                 {/* Purchase Type */}
                 <div className="bg-secondary p-4 rounded-xl mb-6">
-                  <p className="text-sm font-medium text-foreground mb-2">Purchase Options</p>
+                  <p className="text-sm font-medium text-foreground mb-2">
+                    Purchase Options
+                  </p>
                   <div className="space-y-2">
                     <div className="flex items-center gap-2">
                       <Check className="h-4 w-4 text-primary" />
                       <span className="text-sm text-muted-foreground">
-                        Buy individual units from {formatPrice(property.pricePerUnit)}
+                        Buy individual units from{" "}
+                        {formatPrice(property.pricePerUnit)}
                       </span>
                     </div>
                     <div className="flex items-center gap-2">
@@ -361,7 +384,11 @@ export default function PropertyDetailPage({
                   size="lg"
                   className="w-full bg-primary text-primary-foreground hover:bg-primary/90 text-base mb-4"
                 >
-                  <a href={whatsappLink} target="_blank" rel="noopener noreferrer">
+                  <a
+                    href={whatsappLink}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
                     <MessageCircle className="mr-2 h-5 w-5" />
                     Buy Now via WhatsApp
                   </a>
