@@ -38,7 +38,7 @@ export function AboutSection() {
               <span className="text-balance">Real Estate Investment, Reimagined</span>
             </h2>
             <p className="text-muted-foreground text-lg leading-relaxed mb-8">
-              At James Kennel Estates, we believe everyone deserves access to 
+              At Trade Locker Estates, we believe everyone deserves access to 
               premium real estate investment opportunities. Through our innovative 
               tokenized ownership model, you can purchase units in luxury properties 
               worldwide, starting from just one unit.
@@ -87,7 +87,7 @@ export function AboutSection() {
                   <span className="text-primary-foreground font-bold text-lg">JK</span>
                 </div>
                 <div>
-                  <p className="font-semibold text-foreground">James Kennel</p>
+                  <p className="font-semibold text-foreground">Trade locker Estates</p>
                   <p className="text-sm text-muted-foreground">Founder & CEO</p>
                 </div>
               </div>

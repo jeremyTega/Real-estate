@@ -12,7 +12,7 @@ export function Footer() {
               <Building2 className="h-8 w-8 text-primary" />
               <div className="flex flex-col">
                 <span className="font-serif text-xl font-bold text-background leading-tight">
-                  James Kennel
+                  Trade locker Estates
                 </span>
                 <span className="text-xs text-background/60 tracking-widest uppercase">
                   Estates
@@ -107,7 +107,7 @@ export function Footer() {
             <ul className="space-y-3">
               <li className="flex items-center gap-2 text-background/70 text-sm">
                 <Mail className="h-4 w-4 text-primary" />
-                info@jameskennelestates.com
+                info@tradelocker.com
               </li>
               <li className="flex items-center gap-2 text-background/70 text-sm">
                 <Phone className="h-4 w-4 text-primary" />
@@ -124,7 +124,7 @@ export function Footer() {
         <div className="border-t border-background/10 mt-12 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <p className="text-background/50 text-sm">
-              © 2024 James Kennel Estates. All rights reserved.
+              © 2024 Trade Locker Estates. All rights reserved.
             </p>
             <div className="flex gap-6">
               <Link

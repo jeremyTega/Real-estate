@@ -10,9 +10,9 @@ const _playfair = Playfair_Display({ subsets: ["latin"] });
 
 // test
 export const metadata: Metadata = {
-  title: 'James Kennel Estates | Tokenized Real Estate Investment',
+  title: 'Trade Locker Estates | Tokenized Real Estate Investment',
   description: 'Invest in premium real estate through tokenized ownership. Buy fractional units of luxury properties worldwide.',
-  generator: 'jamesknnelestates',
+  generator: 'tradeLockerEstates',
   icons: {
     icon: [
       // {

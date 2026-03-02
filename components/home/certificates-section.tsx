@@ -113,7 +113,7 @@ export function CertificatesSection() {
                   Certificate of Ownership
                 </h3>
                 <p className="text-sm text-muted-foreground mt-2">
-                  James Kennel Estates
+                  Trade Locker Estates
                 </p>
               </div>
 
