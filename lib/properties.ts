@@ -94,7 +94,7 @@ export const properties: Property[] = [
     type: "units", bedrooms: 5, bathrooms: 5, sqft: 6800,
     description: "Restored Victorian masterpiece in Pacific Heights with Golden Gate Bridge views. Original details combined with contemporary updates.",
     features: ["Bay Views", "Garden", "Wine Cellar", "Chef Kitchen", "Period Details", "Garage"],
-    images: ["/properties/sf-1.jpg","/properties/sf-2.jpg","/properties/sf-3.jpg","/properties/sf-4.jpg","/properties/sf-5.jpg"]
+    images: ["/properties/sf-1.webp","/properties/sf-2.jpg","/properties/sf-3.jpg","/properties/sf-4.jpg","/properties/sf-5.jpg"]
   },
   {
     id: "austin-modern",
@@ -228,7 +228,7 @@ export const properties: Property[] = [
     type: "units", bedrooms: 8, bathrooms: 10, sqft: 14000,
     description: "Magnificent country estate set in 30 acres of manicured grounds. Features indoor pool, tennis court, and staff accommodation.",
     features: ["30 Acres", "Indoor Pool", "Tennis Court", "Stables", "Lake", "Staff Wing"],
-    images: ["/properties/surrey-1.jpg","/properties/surrey-2.jpg","/properties/surrey-3.jpg","/properties/surrey-4.jpg","/properties/surrey-5.jpg"]
+    images: ["/properties/surrey-2.jpg","/properties/surrey-3.jpg","/properties/surrey-4.jpg","/properties/surrey-5.jpg"]
   },
   {
     id: "notting-hill",
